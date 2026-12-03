@@ -34,8 +34,8 @@ video.mp4: 14775 frames, 25.000 fps, 51 shots, 50 transitions
 ```
 
 The weights ship inside the package (1.6 MB, plus a 1.6 MB copy as ONNX graphs for the CPU);
-nothing is downloaded at run time. The paper is in
-preparation.
+nothing is downloaded at run time. The model and its evaluation are described in
+[the paper](https://doi.org/10.5281/zenodo.24791190).
 
 ## Python
 
@@ -241,12 +241,16 @@ above recreate it. The `export` extra is only needed for `demo/export_onnx.py` a
 
 ```bibtex
 @misc{jackson2026leanscene,
-  title  = {LeanScene: A 0.39M-Parameter Network for Fast Shot Transition Detection},
-  author = {Lucas Jackson},
-  year   = {2026},
-  note   = {In preparation}
+  title     = {LeanScene: A 0.39M-Parameter Network for Fast Shot Transition Detection},
+  author    = {Jackson, Lucas},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24791190},
+  url       = {https://doi.org/10.5281/zenodo.24791190}
 }
 ```
+
+Paper: [doi.org/10.5281/zenodo.24791190](https://doi.org/10.5281/zenodo.24791190) (preprint on Zenodo).
 
 ## Licence
 
