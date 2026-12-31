@@ -34,8 +34,8 @@ video.mp4: 14775 frames, 25.000 fps, 51 shots, 50 transitions
 ```
 
 The weights ship inside the package (1.6 MB, plus a 1.6 MB copy as ONNX graphs for the CPU);
-nothing is downloaded at run time. The paper is in
-preparation.
+nothing is downloaded at run time. The paper is on
+[alphaXiv](https://www.alphaxiv.org/abs/2612.leanscene-fast-shot-transition-detection).
 
 ## Python
 
@@ -240,10 +240,12 @@ above recreate it. The `export` extra is only needed for `demo/export_onnx.py` a
 
 ```bibtex
 @misc{jackson2026leanscene,
-  title  = {LeanScene: A 0.39M-Parameter Network for Fast Shot Transition Detection},
-  author = {Lucas Jackson},
-  year   = {2026},
-  note   = {In preparation}
+  title     = {LeanScene: A 0.39M-Parameter Network for Fast Shot Transition Detection},
+  author    = {Lucas Jackson},
+  year      = {2026},
+  publisher = {alphaXiv},
+  doi       = {10.83249/7g7h-hj58},
+  url       = {https://www.alphaxiv.org/abs/2612.leanscene-fast-shot-transition-detection}
 }
 ```
 

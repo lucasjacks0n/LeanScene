@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use LeanScene, please cite it as below. The paper is in preparation."
+message: "If you use LeanScene, please cite the paper below."
 title: "LeanScene: A 0.39M-Parameter Network for Fast Shot Transition Detection"
 type: software
 authors:
@@ -7,3 +7,15 @@ authors:
     given-names: Lucas
 license: MIT
 version: 0.2.0
+repository-code: "https://github.com/lucasjacks0n/LeanScene"
+preferred-citation:
+  type: generic
+  title: "LeanScene: A 0.39M-Parameter Network for Fast Shot Transition Detection"
+  authors:
+    - family-names: Jackson
+      given-names: Lucas
+  year: 2026
+  publisher:
+    name: alphaXiv
+  doi: 10.83249/7g7h-hj58
+  url: "https://www.alphaxiv.org/abs/2612.leanscene-fast-shot-transition-detection"
